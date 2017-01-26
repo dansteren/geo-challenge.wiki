@@ -1,0 +1,6 @@
+1. Laura Hovey (Project Manager)
+2. David Call (App Architect)
+3. Jesse Thomson (Data Architect)
+4. Dan Steren (UI/UX)
+5. Yoojeong Berry (Q/A)
+6. Adam Thompson (Documentation)
