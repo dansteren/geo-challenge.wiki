@@ -6,4 +6,4 @@
     * `<guid>e46a0431-4643-432d-9000-e66a60accfa7</guid>`
     * `<property name="appc-app-id" type="string">588ce8c2dc1672423c78e53b</property>`
 
-4. Import Project into Appcelerator Studio.  Open Appcelerator Studio and select File -> Import -> Existing Fold as New Project.  Select the folder created when you cloned the repo (geo-challenge).   Project Type: Alloy - Primary & Mobile should be the only boxes selected.   Hit finish.
+4. Import Project into Appcelerator Studio.  Open Appcelerator Studio and select File -> Import -> Existing Folder as New Project.  Select the folder created when you cloned the repo (geo-challenge).   Project Type: Alloy - Primary & Mobile should be the only boxes selected.   Hit finish.
