@@ -39,6 +39,7 @@ The following list represents the minimum viable product that we expect to deliv
         - Nearby
         - Most recently created
     - Map view
+        - This is the default view
         - User can view map regardless of internet connectivity
         - The quantity of challenges on the map are regulated
         - The challenges shown are prioritized by popularity and the user's history
