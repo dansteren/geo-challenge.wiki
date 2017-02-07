@@ -1,1 +1,1 @@
-[[images/OrgChart2.png]] 
+[[images/OrgChart.png]] 
