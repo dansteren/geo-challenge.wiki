@@ -1,6 +1,6 @@
-## About
-
 _This is a more compact version of our project requirements page_
+
+## About
 
 The following list represents the minimum viable product that we expect to deliver at the end of the semester. Each feature listed here is essential to the project, and can completed within our timeline. There are many more features we would like to add once we complete these basics.
 
