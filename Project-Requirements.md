@@ -20,10 +20,10 @@ The following list represents the minimum viable product that we expect to deliv
     - If the user does not specify an expiration date the challenge will not expire
   - Challenge completion
     - the user must be within 25 feet of the specified location(s) in order to complete a challenge
-  - when a challenge is completed:
-    - the user is notified that the challenge has been completed (within the app, not a push notification)
-    - the challenge is added to the list of the user's achievements
-    - the user's alias is added to the list of users who have completed the specific challenge
+    - when a challenge is completed:
+      - the user is notified that the challenge has been completed (within the app, not a push notification)
+      - the challenge is added to the list of the user's achievements
+      - the user's alias is added to the list of users who have completed the specific challenge
   - Challenge creation process:
     - Two different types
         - single point
