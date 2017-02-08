@@ -1,3 +1,7 @@
+## Summary
+
+Geo Challenge is an application that allows a user to create challenges and share them with the world, challenges created by the user are completed by reaching a certain geographic location.  The user can complete other challenges created by others and their achievements are documented.
+
 ## About
 
 The following list represents the minimum viable product that we expect to deliver at the end of the semester. Each feature listed here is essential to the project, and can completed within our timeline. There are many more features we would like to add once we complete these basics.
