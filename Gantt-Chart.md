@@ -1,1 +1,1 @@
-![gantt chart](https://cloud.githubusercontent.com/assets/5455419/22858911/faf7cc02-f088-11e6-8f33-9011ec391556.png)
+![gantt-chart2](https://cloud.githubusercontent.com/assets/5455419/22907353/e53fc33c-f205-11e6-8ae5-ea205516af3e.png)
