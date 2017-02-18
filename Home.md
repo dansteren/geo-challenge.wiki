@@ -6,4 +6,3 @@ Our Group intends to build an app that encourages community members to go out an
 ## Table of Contents
 
 * [[Project Deliverables]]
-* [[Project Setup Instructions]]
