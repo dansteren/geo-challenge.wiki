@@ -9,16 +9,19 @@ The following list represents the minimum viable product that we expect to deliv
 Features
 
 ### Login
-- **(1.1)**  The user cannot proceed unless authenticated
+- **(1.0)**  The login screen always appears the first time the application is opened after being downloaded
+- **(1.1)**  The user cannot proceed to any other screens unless authenticated
 - **(1.2)**  Once the user is logged in they will stay logged in by default unless they log out manually
 - **(1.3)**  If the user is logged in, the login page will not appear when the app opens
-- **(1.4)**  If the user has not created an account the user can create one
+- **(1.4)**  If the user has not created an account the user can create one by signing in with either their Google or Facebook accounts
 
 ### Create Account
-- **(2.1)**  The user can choose to create an account with either Google or Facebook
-- **(2.2)**  After the user authenticates with Google or Facebook (when creating an account) they are automatically logged in
+- **(2.0)**  The user can choose to create an account with either Google or Facebook
+- **(2.1)**  After the user authenticates with Google or Facebook (when creating an account) they are automatically logged in
 
 ### Challenges
+#### Challenge Creation:
+- **(3.0)**  Challenges are the main part of the game
 - **(3.1)**  Created by the user
 - **(3.2)**  Publicly visible
 - **(3.3)**  Have an expiration date
@@ -36,28 +39,28 @@ Features
         -Text
         -Video
         -Picture
-- **(4.0)** Challenge completion
-  - **(4.0.1)** The user must be within 25 feet of the specified location(s) in order to complete a challenge
-  - **(4.0.2)**  When a challenge is completed:
-    - **(4.0.2.1)**  The user is notified that the challenge has been completed (within  the app, not a push notification)
-    - **(4.0.2.2)**  The challenge is added to the list of the user's achievements
-  - **(4.0.3)**  The user's alias is added to the list of users who have completed  the specific challenge
-- **(5.0)**   View challenges others have created
-- **(5.1)**   There is a List View accessible from the user's main page that can show challenges sorted by:
-  - **(5.1.1)**   Trending
-  - **(5.1.2)**   Nearby
-  - **(5.1.3)**   Most recently created
-- **(5.2)**   Map view
-  - **(5.2.1)**   This is the default view
-  - **(5.2.2)**   User can view map regardless of internet connectivity
-  - **(5.2.3)**   The quantity of challenges visible on the screen at one time are regulated
-  - **(5.2.4)**   The challenges shown are prioritized by popularity and the user's history
-- **(5.3)**   View challenge details
-  - **(5.3.1)**   All content entered by the creator
-  - **(5.3.2)**   List of people who have completed it with a total count
-  - **(5.3.3)**   The user can choose to add the challenge to their list of current challenges
-  - **(5.3.4)**   The user can choose to make the challenge their current active challenge if no other challenges are active
-  - **(5.3.4.1)**  When the user makes a challenge their current active challenge the  challenge is also added to the list of the user's current challenges
+#### Challenge Completion:
+  - **(4.0)** The user must be within 25 feet of the specified location(s) in order to complete a challenge
+  - **(4.1)**  When a challenge is completed:
+    - **(4.1.0)**  The user is notified that the challenge has been completed (within  the app, not a push notification)
+    - **(4.1.2)**  The challenge is added to the list of the user's achievements
+  - **(4.2)**  The user's alias is added to the list of users who have completed  the specific challenge
+#### Viewing Challenges created by others:
+- **(5.0)**   There is a List View accessible from the user's main page that can show challenges sorted by:
+  - **(5.0.0)**   Trending
+  - **(5.0.1)**   Nearby
+  - **(5.0.2)**   Most recently created
+- **(5.1)**   Map view
+  - **(5.1.0)**   This is the default view
+  - **(5.1.1)**   User can view map regardless of internet connectivity
+  - **(5.1.2)**   The quantity of challenges visible on the screen at one time are regulated
+  - **(5.1.3)**   The challenges shown are prioritized by popularity and the user's history
+- **(5.2)**   View challenge details
+  - **(5.2.0)**   All content entered by the creator
+  - **(5.2.1)**   List of people who have completed it with a total count
+  - **(5.2.2)**   The user can choose to add the challenge to their list of current challenges
+  - **(5.2.3)**   The user can choose to make the challenge their current active challenge if no other challenges are active
+    - **(5.2.3.0)**  When the user makes a challenge their current active challenge the  challenge is also added to the list of the user's current challenges
 
 ### Users
 - **(6.0)**   User Profile
