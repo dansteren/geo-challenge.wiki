@@ -48,19 +48,21 @@ Challenges are the main part of the game, users can create, view, and complete c
       - **(3.2.1.2.3)**   The user must reach every point in the specified order in order to complete the challenge
     - **(3.3.1.3)**   The creator can add content at the locations of the challenges (can add data to each point in a multipoint challenge)
       - **(3.3.1.3.0)**  Allowed content types include
-            - **(3.3.1.3.0.0)**  Text
-              - **(3.3.1.3.0.0.0)**  There is the field wherein a user can insert text
-            - **(3.3.1.3.0.1.0)**  Images
-              - **(3.3.1.3.0.1.0.0)**  There is an upload button which allows the user to upload and image
-            - **(3.3.1.3.0.2.0)**  Video
-              - **(3.3.1.3.0.2.0.0)**  The upload button also allows the user to upload video
-          - **(3.3.1.3.1)**  Their is a size limit imposed and any uploads larger than permitted will be rejected
+        - **(3.3.1.3.0.0)**  Text
+          - **(3.3.1.3.0.0.0)**  There is the field wherein a user can insert text
+        - **(3.3.1.3.0.1.0)**  Images
+          - **(3.3.1.3.0.1.0.0)**  There is an upload button which allows the user to upload and image
+        - **(3.3.1.3.0.2.0)**  Video
+          - **(3.3.1.3.0.2.0.0)**  The upload button also allows the user to upload video
+      - **(3.3.1.3.1)**  Their is a size limit imposed (TBD), any uploads larger than permitted will be rejected
+
 #### Challenge Completion:
   - **(4.0)** The user must be within 25 feet of the specified location(s) in order to complete a challenge
   - **(4.1)**  When a challenge is completed:
     - **(4.1.0)**  The user is notified that the challenge has been completed (within  the app, not a push notification)
     - **(4.1.2)**  The challenge is added to the list of the user's achievements
   - **(4.2)**  The user's alias is added to the list of users who have completed  the specific challenge
+
 #### Viewing Challenges created by others:
 - **(5.0)**   There is a List View accessible from the user's main page that can show challenges sorted by:
   - **(5.0.0)**   Trending
