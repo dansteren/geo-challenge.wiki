@@ -12,37 +12,49 @@ The following list represents the minimum viable product that we expect to deliv
 
 ## Features
 
-### Login
+### Authentication
+It is necessary for a user to be authenticated in order to use the app, as each challenge (to be later explained) is linked to a user's account
+
+#### Login
 - **(1.0)**  The login screen always appears the first time the application is opened after being downloaded
 - **(1.1)**  The user cannot proceed to any other screens unless authenticated
 - **(1.2)**  Once the user is logged in they will stay logged in by default unless they log out manually
 - **(1.3)**  If the user is logged in, the login page will not appear when the app opens
 - **(1.4)**  If the user has not created an account the user can create one by signing in with either their Google or Facebook accounts
 
-### Create Account
+#### Create Account
 - **(2.0)**  The user can choose to create an account with either Google or Facebook
 - **(2.1)**  After the user authenticates with Google or Facebook (when creating an account) they are automatically logged in
 
 ### Challenges
+Challenges are the main part of the game, users can create, view, and complete challenges completed by themselves or others.  Challenges are completed by reaching 1 or more geographic locations.
+
 #### Challenge Creation:
-- **(3.0)**  Challenges are the main part of the game
-- **(3.1)**  Created by the user
-- **(3.2)**  Publicly visible
-- **(3.3)**  Have an expiration date
-  - **(3.3.1)**  If the user does not specify an expiration date the challenge will not expire
-- **(3.4)**  Challenge creation process:
-  - **(3.4.1)**  Two different types:
-    - **(3.4.1.1)**   Single point (a single point challenge consists of the user having to reach a single point)
-    - **(3.4.1.2)**   Multi point
-      - **(3.4.1.2.1)**   Designated route of sequential points
-      - **(3.4.1.2.2)**   All points visible
-      - **(3.4.1.2.3)**   There is a specified order
-      - **(3.4.1.2.4)**   The user must reach every point in the specified order in order to complete the challenge
-    - **(3.4.1.3)**   The creator can add content at the locations of the challenges (can add data to each point in a multipoint challenge)
-      - **(3.4.1.3.1)**Different types of content
-        -Text
-        -Video
-        -Picture
+- **(3.0)**  The user has permissions to create challenges
+- **(3.1)**  All challenges created by any user are visible to all other geo challenge users
+- **(3.2)**  A property associated with each challenge has an expiration date
+  - **(3.2.0)**  If the user does not specify an expiration date the challenge will not expire
+- **(3.3)**  When the user chooses to create a challenge they have different options
+  - **(3.3.0)**  The two types of challenges are single point and multipoint challenges
+  - **(3.3.1)**  The user does not have to specify whether they would like to create a single point or multi point challenge when starting the challenge creation process
+    - **(3.3.1.0)**  The individual points within single point and multi point challenges do not differ from a user's perspective
+    - **(3.3.1.1)**  Single point:
+      - **(3.3.1.1.0)** to create a single point challenge the user is able publish their challenge after specifying one geographic point and adding data to it
+      - **(3.3.1.1.1)**   In order to complete the challenge the user only has to reach a single point
+    - **(3.2.1.2)**   Multi point:
+      - **(3.2.1.2.0)**   Designated route of sequential points
+      - **(3.2.1.2.1)**   All points visible
+      - **(3.2.1.2.2)**   There is a specified order
+      - **(3.2.1.2.3)**   The user must reach every point in the specified order in order to complete the challenge
+    - **(3.3.1.3)**   The creator can add content at the locations of the challenges (can add data to each point in a multipoint challenge)
+      - **(3.3.1.3.0)**  Allowed content types include
+            - **(3.3.1.3.0.0)**  Text
+              - **(3.3.1.3.0.0.0)**  There is the field wherein a user can insert text
+            - **(3.3.1.3.0.1.0)**  Images
+              - **(3.3.1.3.0.1.0.0)**  There is an upload button which allows the user to upload and image
+            - **(3.3.1.3.0.2.0)**  Video
+              - **(3.3.1.3.0.2.0.0)**  The upload button also allows the user to upload video
+          - **(3.3.1.3.1)**  Their is a size limit imposed and any uploads larger than permitted will be rejected
 #### Challenge Completion:
   - **(4.0)** The user must be within 25 feet of the specified location(s) in order to complete a challenge
   - **(4.1)**  When a challenge is completed:
