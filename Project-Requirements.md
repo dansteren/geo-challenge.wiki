@@ -1,4 +1,4 @@
-## Product Summary
+# Product Summary
 
 Geo Challenge is an application that allows a person to create challenges and share them with the world.  Challenges created by the user are completed by reaching a certain geographic location or multiple locations.  The user can complete other challenges created by themselves or any other user and their achievements are documented. Users get points on each challenge completed. 
 
