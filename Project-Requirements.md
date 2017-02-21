@@ -1,35 +1,35 @@
-## Product Summary
+# Product Summary
 
 Geo Challenge is an application that allows a person to create challenges and share them with the world.  Challenges created by the user are completed by reaching a certain geographic location or multiple locations.  The user can complete other challenges created by themselves or any other user and their achievements are documented. Users get points on each challenge completed. 
 
 ***
 
-## About
+# About
 
 The following list represents the minimum viable product that we expect to deliver at the end of the semester. Each feature listed here is essential to the project, and can be completed within our timeline. There are many more features we would like to add once we complete these basics.
 
 ***
 
-## Features
+# Features
 
-### Authentication
+## Authentication
 It is necessary for a user to be authenticated in order to use the app, as each challenge (to be later explained) is linked to a user's account
 
-#### Login
+### Login
 - **(1.0)**  The login screen always appears the first time the application is opened after being downloaded
 - **(1.1)**  The user cannot proceed to any other screens unless authenticated
 - **(1.2)**  Once the user is logged in they will stay logged in by default unless they log out manually
 - **(1.3)**  If the user is logged in, the login page will not appear when the app opens
 - **(1.4)**  If the user has not created an account the user can create one by signing in with either their Google or Facebook accounts
 
-#### Create Account
+### Create Account
 - **(2.0)**  The user can choose to create an account with either Google or Facebook
 - **(2.1)**  After the user authenticates with Google or Facebook (when creating an account) they are automatically logged in
 
-### Challenges
+## Challenges
 Challenges are the main part of the game, users can create, view, and complete challenges completed by themselves or others.  Challenges are completed by reaching 1 or more geographic locations.
 
-#### Challenge Data:
+### Challenge Data:
 - **(3.0)** Each challenge includes the following data:
   - **(3.0.0)**  A unique ID (not publicly visible)
   - **(3.0.1)**  A challenge description entered by the user who created the challenge
@@ -39,7 +39,7 @@ Challenges are the main part of the game, users can create, view, and complete c
   - **(3.0.5)**  An expiration date
   
 
-#### Challenge Creation:
+### Challenge Creation:
 - **(4.0)**  All users have permission to create challenges
 - **(4.1)**  All challenges created by any user are visible to all other geo challenge users
 - **(4.2)**  A property associated with each challenge has an expiration date
@@ -66,14 +66,14 @@ Challenges are the main part of the game, users can create, view, and complete c
           - **(4.3.1.3.0.2.0.0)**  The upload button also allows the user to upload video
       - **(4.3.1.3.1)**  Their is a size limit imposed (TBD), any uploads larger than permitted will be rejected
 
-#### Challenge Completion:
+### Challenge Completion:
   - **(5.0)**  The user must be within 25 feet of the specified location(s) in order to complete a challenge
   - **(5.1)**  When a challenge is completed:
     - **(5.1.0)**  The user is notified that the challenge has been completed (within  the app, not a push notification)
     - **(5.1.2)**  The challenge is added to the list of the user's achievements
     - **(5.1.3)**  The user's alias is added to the list of users who have completed  the specific challenge
 
-#### Viewing Challenges created by others:
+### Viewing Challenges created by others:
 - **(6.0)**   There is a List View accessible from the user's main page that can show challenges sorted by:
   - **(6.0.0)**   Trending
   - **(6.0.1)**   Nearby
@@ -90,11 +90,11 @@ Challenges are the main part of the game, users can create, view, and complete c
   - **(6.2.3)**   The user can choose to make the challenge their current active challenge if no other challenges are active
     - **(6.2.3.0)**  When the user makes a challenge their current active challenge the  challenge is also added to the list of the user's current challenges
 
-### Users
+## Users
 
 A new user is created each time a person creates an account through Google or Facebook, not much personal information will be stored as it will not be necessary
 
-#### User Data:
+### User Data:
 - **(7.0)**  Data associated with each user includes:
   - **(7.0.0)**   User Profile
   - **(7.0.1)**   The user's name
