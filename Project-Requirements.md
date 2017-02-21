@@ -1,4 +1,4 @@
-# Product Summary
+## Product Summary
 
 Geo Challenge is an application that allows a person to create challenges and share them with the world.  Challenges created by the user are completed by reaching a certain geographic location or multiple locations.  The user can complete other challenges created by themselves or any other user and their achievements are documented. Users get points on each challenge completed. 
 
@@ -94,14 +94,17 @@ Challenges are the main part of the game, users can create, view, and complete c
 
 A new user is created each time a person creates an account through Google or Facebook, not much personal information will be stored as it will not be necessary
 
-### User Data:
-- **(7.0)**  Data associated with each user includes:
-  - **(7.0.0)**   User Profile
-  - **(7.0.1)**   The user's name
-  - **(7.0.2)**   List View of challenges the user has created
-  - **(7.0.3)**   List View of challenges the user has completed (achievements)
-  - **(7.0.4)**   Current challenges
-    - **(7.0.4.1)**   Challenges the user would like to complete
-    - **(7.0.4.2)**   Within the current challenges there is one single active challenge
-    - **(7.0.4.3)**   The user can only have one active challenge at a time
-  - **(7.0.5)**  A unique ID (not publicly visible)
+### User data that can be viewed publicly:
+- **(7.0)**   The user's display name
+- **(7.1)**   The user's display name
+- **(7.2)**   List View of challenges the user has created
+- **(7.3)**   List View of challenges the user has completed (achievements)
+- **(7.4)**   Current challenges
+  - **(7.4.0)**   A list of challenges the user would like to complete
+    - **(7.4.0.0)**   Within the current challenges there is one single active challenge
+      - **(7.4.0.0.0)**   The user can only have one active challenge at a time
+
+### User data that is not publicly visible:
+  - **(7.0.0)**   A unique ID
+  - **(7.0.1)**   The user's email
+  - **(7.0.2)**   The date the account was created by the user
