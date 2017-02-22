@@ -7,3 +7,4 @@ Our Group intends to build an app that encourages community members to go out an
 
 * [[Project Deliverables]]
 * [[Project Requirements]]
+* [Server Wiki] (https://github.com/enexia79/geo-challenge-server/wiki)
