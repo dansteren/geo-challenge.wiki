@@ -6,3 +6,4 @@ Week By Week Project Deliverables:
 4. [[Pert Chart]] and [[Gantt Chart]]
 5. [[Design Document]]
 6. [[Test Plan and Specification]]
+7. [[Project Video]]
